@@ -1,2 +1,2 @@
 add and remove users
-it shows rols
+it shows roles
